@@ -1,0 +1,23 @@
+# 构建产物（可由 rebuild_payload.py / compile_exe.ps1 重建）
+dist/
+src/payload.zip
+*.exe
+*.exe.bak*
+
+# 本地运行/交付数据（不入库）
+runtime/
+输出/
+工作内容/
+工程信息.json
+
+# Python
+__pycache__/
+*.pyc
+
+# 仅本地保留：模板重建参考数据、完整用户手册（已在 Release 交付）
+参考/
+使用说明.md
+
+# 仅本地保留：交付 zip 同步脚本（不属于 exe 构建链）
+make_delivery_zips.py
+sync_delivery.py
