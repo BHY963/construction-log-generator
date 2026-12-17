@@ -33,7 +33,7 @@ Windows 单文件便携工具：按「三步走」从《资料日期.xlsx》台�
 | `资料日期模板.xlsx` / `历史天气提取.xlsx` / `天气缓存.json` / `项目配置.json` | 模板、天气缓存与默认配置 |
 
 > 不入库（见 `.gitignore`）：`dist/`、`src/payload.zip`、`*.exe`、`runtime/`、`输出/`、`工作内容/`、`工程信息.json`、`参考/`（模板重建参考数据）、`使用说明.md`（完整用户手册，随 Release 分发）、`make_delivery_zips.py` / `sync_delivery.py`（交付 zip 同步脚本）。
-> `src/payload.zip` 由 `rebuild_payload.py` 从 `scripts/` 等生成。以上仅本机保留，需要时可从 git 历史找回。
+> `src/payload.zip` 由 `rebuild_payload.py` 从 `scripts/` 等生成。以上文件仅本机保留，不随仓库分发。
 
 ## 构建
 
@@ -49,3 +49,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\compile_exe.ps1
 - exe 启动时会把内嵌资源**全量释放**到 `runtime\`，改 `runtime\scripts` 无效；必须改 `scripts/` 后重建 exe。
 - 只跑旧 exe 不重建，会看到「改了没生效」。
 - `工程信息.json` 属本机项目资料，不随仓库分发。
+
+## 许可
+
+本项目采用 [MIT License](LICENSE) 开源。
